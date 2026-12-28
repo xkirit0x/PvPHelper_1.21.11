@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "pvphelper",
+  "version": "${version}",
+  "name": "PvP Helper",
+  "description": "Item-Lock, Partikel-Schalter und Item-Größe",
+  "environment": "client",
+  "entrypoints": { "client": ["de.pvphelper.PvpHelper"] },
+  "mixins": ["pvphelper.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}

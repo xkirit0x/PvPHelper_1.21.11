@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.pvphelper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LocalPlayerMixin", "ContainerScreenMixin", "HudMixin", "ParticleMixin", "ItemRendererMixin", "ItemStateMixin", "TotemPopMixin", "NameMixin", "TotemAnimationMixin", "ShieldMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
